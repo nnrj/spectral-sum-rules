@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Keep the original reference bytes on every platform for SHA-256 checks.
+/reference/*.json -text !eol whitespace=cr-at-eol
+
+# The reproduction archive can run without repository configuration.
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore

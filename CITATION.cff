@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+type: software
+title: "Reproduction code for Exact spectral sum rules and propagator rigidity on a magnetized sphere"
+message: >-
+  Please cite this software if you use the calculations. Include the version
+  or commit you ran. Cite the associated paper for the mathematical results.
+authors:
+  - family-names: Liu
+    given-names: Dongxu
+    affiliation: "Independent Researcher, Beijing, China"
+    orcid: "https://orcid.org/0009-0009-5898-5029"
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Python verification of spectral sum rules on a round sphere with magnetic
+  flux. The programs recompute rational connection weights, finite-flux
+  examples, matrix residuals, signed level tests and Gauss-Jacobi integrals.
+  Reference data are available under CC BY 4.0.
+keywords:
+  - mathematical physics
+  - monopole harmonics
+  - spectral sum rules
+  - Jacobi polynomials
+  - reproducibility

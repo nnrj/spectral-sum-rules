@@ -1,0 +1,27 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Generated results and archives
+/results/
+/dist/
+*.zip
+
+# Manuscript and submission files are kept separately
+*.pdf
+*.docx
+*.tex
+*.bib
+/submission/
+
+# Editor, OS and local configuration
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
