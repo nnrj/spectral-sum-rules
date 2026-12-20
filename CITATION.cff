@@ -3,22 +3,39 @@ type: software
 title: "Reproduction code for Exact spectral sum rules and propagator rigidity on a magnetized sphere"
 message: >-
   Please cite this software if you use the calculations. Include the version
-  or commit you ran. Cite the associated paper for the mathematical results.
+  or commit you ran. For the mathematical results, cite the preprint listed
+  under references.
 authors:
   - family-names: Liu
     given-names: Dongxu
     affiliation: "Independent Researcher, Beijing, China"
     orcid: "https://orcid.org/0009-0009-5898-5029"
 version: "1.0.0"
+repository-code: "https://github.com/nnrj/spectral-sum-rules"
 license: MIT
 abstract: >-
   Python verification of spectral sum rules on a round sphere with magnetic
   flux. The programs recompute rational connection weights, finite-flux
   examples, matrix residuals, signed level tests and Gauss-Jacobi integrals.
-  Reference data are available under CC BY 4.0.
+  Reference data are available under CC BY-NC 4.0.
 keywords:
   - mathematical physics
   - monopole harmonics
   - spectral sum rules
   - Jacobi polynomials
   - reproducibility
+references:
+  - type: article
+    status: preprint
+    title: "Exact spectral sum rules and propagator rigidity on a magnetized sphere"
+    authors:
+      - family-names: Liu
+        given-names: Dongxu
+        orcid: "https://orcid.org/0009-0009-5898-5029"
+    publisher:
+      name: Zenodo
+    year: 2026
+    date-published: "2026-12-20"
+    version: "1.0"
+    doi: "10.5281/zenodo.25375606"
+    url: "https://zenodo.org/records/25375606"

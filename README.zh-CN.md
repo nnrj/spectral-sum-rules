@@ -1,8 +1,8 @@
 # 磁通球面上的精确谱求和规则与传播函数的刚性
 
-[English](README.md) · [参考表与数据字段](reference/README.md) · [引用信息](CITATION.cff)
+[English](README.md) · [参考表与数据字段](reference/README.md) · [软件引用信息](CITATION.cff)
 
-本仓库提供[刘东旭（Dongxu Liu）](https://orcid.org/0009-0009-5898-5029)的论文 *Exact spectral sum rules and propagator rigidity on a magnetized sphere* 所用的复算程序与参考数据。程序从数学公式和固定随机种子生成输入，运行时无需原研究项目、外部数据或 AI 服务。
+本仓库提供[刘东旭（Dongxu Liu）](https://orcid.org/0009-0009-5898-5029)的预印本 [*Exact spectral sum rules and propagator rigidity on a magnetized sphere*](https://zenodo.org/records/25375606) 所用的复算程序与参考数据。程序从数学公式和固定随机种子生成输入，运行时无需原研究项目、外部数据或 AI 服务。
 
 ## 先用标准库核对精确结果
 
@@ -52,6 +52,14 @@ python3.13 -m venv .venv
 
 最后一项刻意给两类耦合使用不同的源，预期会出现较大的求和残差。程序以此检验共同源假设。表中数值均由程序计算得出，论文中的全称结论依靠解析证明。
 
-[校验清单](SHA256SUMS.txt)记录原始三份计算脚本、依赖清单和两份参考 JSON 的 SHA-256。OpenAI Codex 协助编程和整理文档。引用计算结果时请注明[软件版本](CITATION.cff)或 Git 提交号，数学结论请引用相应论文。
+[校验清单](SHA256SUMS.txt)记录原始三份计算脚本、依赖清单和两份参考 JSON 的 SHA-256。OpenAI Codex 协助编程和整理文档。
 
-软件及说明文档采用 [MIT 许可](LICENSE)，两份参考 JSON 采用 [CC BY 4.0 许可](reference/LICENSE.md)。
+## 引用与许可
+
+引用数学结论时，请注明预印本出处。
+
+> Liu, D. (2026). *Exact spectral sum rules and propagator rigidity on a magnetized sphere* (Version 1.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25375606](https://doi.org/10.5281/zenodo.25375606)
+
+引用计算结果时，请按[软件引用信息](CITATION.cff)注明所用的软件版本或 Git 提交号。随预印本 1.0 版归档的代码与软件 1.0.0 版的提交 [`3116e2f`](https://github.com/nnrj/spectral-sum-rules/commit/3116e2fa9be99ea16eb68e40fc8e783092b2457e) 一致。
+
+软件及说明文档采用 [MIT 许可](LICENSE)，两份参考 JSON 采用 [CC BY-NC 4.0 许可](reference/LICENSE.md)。

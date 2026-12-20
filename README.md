@@ -1,8 +1,8 @@
 # Spectral sum rules on a magnetized sphere
 
-[中文说明](README.zh-CN.md) · [Reference tables](reference/README.md) · [Citation](CITATION.cff)
+[中文说明](README.zh-CN.md) · [Reference tables](reference/README.md) · [Software citation](CITATION.cff)
 
-Reproduce the calculations in *Exact spectral sum rules and propagator rigidity on a magnetized sphere* by [Dongxu Liu](https://orcid.org/0009-0009-5898-5029), Independent Researcher, Beijing, China.
+Reproduce the calculations in the preprint [*Exact spectral sum rules and propagator rigidity on a magnetized sphere*](https://zenodo.org/records/25375606) by [Dongxu Liu](https://orcid.org/0009-0009-5898-5029), Independent Researcher, Beijing, China.
 
 The programs test how two sums over excited states are related to the light matrix when both couplings come from the same local source. They generate the inputs from the formulas and a fixed random seed. The numerical tests use wave functions on the sphere. No external dataset, network connection or AI service is needed to run the calculations once the dependencies are installed.
 
@@ -68,4 +68,10 @@ OpenAI Codex assisted with the implementation and documentation. Python computes
 
 ## Citation and reuse
 
-Please cite the paper for the mathematical results and [this software](CITATION.cff) for the computations. Include the version or Git commit used. The [MIT license](LICENSE) covers the programs and documentation. The two reference JSON files are distributed under [CC BY 4.0](reference/LICENSE.md).
+For the mathematical results, cite the preprint.
+
+> Liu, D. (2026). *Exact spectral sum rules and propagator rigidity on a magnetized sphere* (Version 1.0) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25375606](https://doi.org/10.5281/zenodo.25375606)
+
+For the computations, cite the [software](CITATION.cff) and include the version or Git commit you ran. The code archived with preprint version 1.0 matches software version 1.0.0 at commit [`3116e2f`](https://github.com/nnrj/spectral-sum-rules/commit/3116e2fa9be99ea16eb68e40fc8e783092b2457e).
+
+The [MIT license](LICENSE) covers the programs and documentation. The two reference JSON files are distributed under [CC BY-NC 4.0](reference/LICENSE.md).

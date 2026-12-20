@@ -2,6 +2,8 @@
 
 [Run the checks](../README.md) · [Exact results](exact.json) · [Numerical results](numerical.json) · [Data license](LICENSE.md)
 
+Tables S1 and S2 below correspond to Sections S3 and S4 of the supplementary material (`SI.pdf`) for [version 1.0 of the preprint](https://zenodo.org/records/25375606).
+
 The two JSON files contain computed values. The verifier creates all inputs before reading these files. The optional comparison checks every field, including row counts and identifiers.
 
 ## Exact arithmetic
